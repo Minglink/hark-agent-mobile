@@ -79,7 +79,7 @@ public class HarkAboutCardsView extends LinearLayout {
         View qqRow = createActionRow(
             context,
             "官方 QQ 交流群",
-            "338431075 (点击直达 / 复制)",
+            "1084913983 (点击直达 / 复制)",
             "加入群",
             accentBlue,
             accentPillBg,

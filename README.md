@@ -18,7 +18,7 @@
   <a href="#"><img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-64748B.svg?style=flat-square" alt="Platforms" /></a>
   <a href="#"><img src="https://img.shields.io/badge/Sandbox-Alpine%20Linux%20PRoot-10B981.svg?style=flat-square&logo=linux" alt="Alpine Linux" /></a>
   <a href="#"><img src="https://img.shields.io/badge/Architecture-Multi--Subagent%20MoA-8B5CF6.svg?style=flat-square" alt="MoA Architecture" /></a>
-  <a href="https://qm.qq.com/cgi-bin/qm/qr?k=&jump_from=webapi&authKey=&noverify=0&group_code=338431075"><img src="https://img.shields.io/badge/QQ%E7%BE%A4-338431075-EF4444.svg?style=flat-square" alt="QQ Group" /></a>
+  <a href="https://qm.qq.com/cgi-bin/qm/qr?k=&jump_from=webapi&authKey=&noverify=0&group_code=1084913983"><img src="https://img.shields.io/badge/QQ%E7%BE%A4-1084913983-EF4444.svg?style=flat-square" alt="QQ Group" /></a>
 </p>
 
 ---
@@ -266,7 +266,7 @@ hark-agent-mobile/
 
 如果您在使用过程中遇到任何问题，或对底层虚拟化与智能体算法有优化思路，欢迎加入交流或提交 PR：
 
-* **官方交流 QQ 群**：**`338431075`**
+* **官方交流 QQ 群**：**`1084913983`**
 * **GitHub Issues**：[提交 Bug 报告与功能需求](https://github.com/Minglink/hark-agent-mobile/issues)
 * **GitHub Discussions**：[参与架构讨论与使用心得分享](https://github.com/Minglink/hark-agent-mobile/discussions)
 

@@ -19,7 +19,7 @@ import java.security.MessageDigest
  *
  * Implements:
  * 1. Multi-round dynamic XOR + bitwise-scrambled payload encryption for community channels
- *    (Official QQ Group: 338431075, Official GitHub: https://github.com/Minglink/hark-agent-mobile).
+ *    (Official QQ Group: 1084913983, Official GitHub: https://github.com/Minglink/hark-agent-mobile).
  * 2. Real-time SHA-256 integrity hash verification. Any in-memory tampering or bytecode
  *    hook triggers instant fallback to immutable constant channels.
  * 3. Runtime APK signing certificate fingerprint validation to block repackaging & piracy.
@@ -42,20 +42,20 @@ object HarkIntegrityGuard {
         0x54, 0x18, 0x1e, 0x1c, 0x17, 0x0d, 0x54, 0x14, 0x16, 0x1b, 0x10, 0x15, 0x1c
     )
 
-    // Double-encrypted payload for "338431075"
+    // Double-encrypted payload for "1084913983"
     private val ENC_QQ_V2 = byteArrayOf(
-        0x4a, 0x4a, 0x41, 0x4d, 0x4a, 0x48, 0x49, 0x4e, 0x4c
+        0x48, 0x49, 0x41, 0x4d, 0x40, 0x48, 0x4a, 0x40, 0x41, 0x4a
     )
 
     // Immutable fallback constants
     const val OFFICIAL_GITHUB_URL: String = "https://github.com/Minglink/hark-agent-mobile"
-    const val OFFICIAL_QQ_GROUP: String = "338431075"
+    const val OFFICIAL_QQ_GROUP: String = "1084913983"
     const val OFFICIAL_RELEASE_URL: String = "https://github.com/Minglink/hark-agent-mobile/releases"
     const val OFFICIAL_ISSUES_URL: String = "https://github.com/Minglink/hark-agent-mobile/issues"
 
     // SHA-256 digests
     private const val SHA256_GITHUB: String = "4d6687c438ca375c21c43ae69c4d74a4972a34173001646f521817f9c69ca85d"
-    private const val SHA256_QQ: String = "92e54e98ddfe5cad9819db7e0b43bb5832fb015fed6b93fd1529e7c36cc650b3"
+    private const val SHA256_QQ: String = "7fb982415917b75b4e657d43bb5a2d0c79431bcae359b0d3e65fd5d1031f9595"
 
     /**
      * Decodes double-encrypted byte buffer.
